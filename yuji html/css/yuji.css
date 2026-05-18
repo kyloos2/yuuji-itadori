@@ -1,0 +1,122 @@
+body {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    font-family: 'Nosifer', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+h1 {
+    color: crimson;
+    font-family: "Nosifer", cursive;
+    text-align: center;
+    
+}
+
+h1 {
+
+  font-family: "Nosifer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+p {
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  align-items: center;
+
+}
+
+.texto-info{
+    display: flex;
+    grid-auto-columns: auto;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+}
+
+
+hr {
+    width: 50%;
+    border: 2px solid crimson;
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 700px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+img, video {
+    border-radius: 10px;
+    border: 2px solid #333;
+    transition: transform 1.0s;
+    align-items: center;
+    display: flex;
+    
+    /* Prepara para um efeito legal */
+}
+
+/* Efeito Bônus: A imagem aumenta um pouco ao passar o mouse */
+img:hover {
+    transform: scale(1.05);
+    border-color: crimson;
+}
+
+.poderes{
+
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    
+    
+}
+
+.galeria {
+    display: flex;          /* Ativa o alinhamento inteligente */
+    flex-wrap: wrap;        /* Faz as imagens irem para a linha de baixo se a tela for pequena */
+    gap: 15px;              /* Cria um espaçamento igual entre as fotos/vídeo */
+    align-items: center;    /* Alinha todos perfeitamente pelo centro vertical */
+    justify-content: center;/* Centraliza a galeria inteira na página (opcional) */
+}
+
+/* Garante que todas as imagens e vídeos tenham exatamente o mesmo comportamento */
+.galeria img, .galeria video {
+    max-width: 300px;
+    height: 200px;          /* Define uma altura fixa igual para todos */
+    object-fit: cover;      /* Corta a imagem proporcionalmente para não distorcer ou esticar */
+    border-radius: 8px;     /* Opcional: deixa as bordas arredondadas e mais bonitas */
+}
+
+.koku{
+   background-color: red;
+    padding: 10px;
+    margin: 250px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.koku {
+    display: block;
+    margin: 0 auto;
+  }
+
+.poderes{
+    font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 100px;
+  }
+
